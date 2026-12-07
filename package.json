@@ -39,24 +39,24 @@
     "@anthropic-ai/sandbox-runtime": "0.0.83",
     "@edge-connector/sdk": "workspace:*",
     "@hono/node-server": "^2.1.11",
-    "@tauri-apps/api": "2.12.5",
-    "@tauri-apps/plugin-dialog": "^2.8.4",
+    "@tauri-apps/api": "2.13.0",
+    "@tauri-apps/plugin-dialog": "^2.9.0",
     "ajv": "8.20.0",
     "esbuild": "0.28.2",
     "hono": "^4.13.23",
     "proper-lockfile": "^4.1.2",
     "tsx": "^4.23.15",
     "typescript": "7.0.2",
-    "undici": "^8.13.1",
-    "ws": "^8.23.0",
+    "undici": "^8.14.0",
+    "ws": "^8.23.1",
     "yaml": "^2.9.1"
   },
   "resolutions": {
     "@anthropic-ai/sandbox-runtime/zod": "4.6.6"
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.6.9",
-    "@tauri-apps/cli": "2.12.6",
+    "@biomejs/biome": "^2.6.10",
+    "@tauri-apps/cli": "2.13.0",
     "@types/node": "26.6.11",
     "@types/proper-lockfile": "^4.1.4",
     "@types/ws": "^8.18.2"
