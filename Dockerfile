@@ -1,4 +1,4 @@
-FROM node:26.13.1-bookworm-slim@sha256:0042e17d232a87a2cd485be1da7900fca4d10a4ad11b29e9285da1d2e54798c9 AS build
+FROM node:26.15.0-bookworm-slim@sha256:4a5807762790d6e489c993634938788d597859e636be4c5219f4f3690119ba2f AS build
 
 WORKDIR /app
 RUN npm install --global corepack@0.36.0 && corepack enable
@@ -17,7 +17,7 @@ COPY tools/ ./tools/
 COPY test/ ./test/
 RUN yarn build && yarn workspaces focus --all --production
 
-FROM node:26.13.1-bookworm-slim@sha256:0042e17d232a87a2cd485be1da7900fca4d10a4ad11b29e9285da1d2e54798c9
+FROM node:26.15.0-bookworm-slim@sha256:4a5807762790d6e489c993634938788d597859e636be4c5219f4f3690119ba2f
 LABEL org.opencontainers.image.source="https://github.com/FLAMOX365/flamox-edge-connector" \
       org.opencontainers.image.description="Edge Connector runtime" \
       org.opencontainers.image.licenses="MIT"
